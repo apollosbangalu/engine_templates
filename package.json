@@ -23,7 +23,7 @@
     "url": "git+https://github.com/ThatOpen/engine_templates.git"
   },
   "dependencies": {
-    "inquirer": "9.2.11",
+    "inquirer": "9.3.8",
     "ncp": "2.0.0"
   }
 }
